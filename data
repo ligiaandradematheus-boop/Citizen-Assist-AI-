@@ -1,0 +1,137 @@
+#Relatório CSV
+id,categoria,titulo,acessos,total_palavras_chave
+
+
+
+#base_conhecimento.json
+[
+    {
+        "id": 1,
+        "categoria": "Documentos",
+        "titulo": "Criar uma conta gov.br",
+        "palavras_chave": [
+            "conta gov br",
+            "gov br",
+            "login gov",
+            "senha gov",
+            "acesso digital"
+        ],
+        "resposta": "A conta gov.br permite acessar diversos serviços públicos digitais com um único login. Para criar, entre no portal oficial, informe seu CPF e siga as etapas apresentadas. A criação também pode ser feita pelo aplicativo gov.br.",
+        "fonte": "https://www.gov.br/pt-br/servicos/criar-sua-conta-gov.br",
+        "acessos": 0
+    },
+    {
+        "id": 2,
+        "categoria": "Documentos",
+        "titulo": "Obter a Carteira de Trabalho Digital",
+        "palavras_chave": [
+            "carteira de trabalho",
+            "ctps digital",
+            "trabalho digital",
+            "carteira profissional",
+            "emprego"
+        ],
+        "resposta": "Para obter a Carteira de Trabalho Digital, é necessário ter CPF e uma conta autenticada gov.br. O acesso pode ser feito pelo aplicativo ou pelo serviço oficial na internet.",
+        "fonte": "https://www.gov.br/pt-br/servicos/obter-a-carteira-de-trabalho",
+        "acessos": 0
+    },
+    {
+        "id": 3,
+        "categoria": "Documentos",
+        "titulo": "Solicitar o primeiro título de eleitor",
+        "palavras_chave": [
+            "titulo de eleitor",
+            "titulo eleitoral",
+            "primeiro titulo",
+            "documento eleitoral",
+            "alistamento eleitoral"
+        ],
+        "resposta": "O primeiro título pode ser solicitado pelo Autoatendimento Eleitoral do TSE ou presencialmente em uma unidade da Justiça Eleitoral. Consulte a página oficial para conferir documentos e etapas atualizadas.",
+        "fonte": "https://www.tse.jus.br/servicos-eleitorais/titulo-eleitoral/autoatendimento-eleitoral",
+        "acessos": 0
+    },
+    {
+        "id": 4,
+        "categoria": "Saúde",
+        "titulo": "Consultar informações no Meu SUS Digital",
+        "palavras_chave": [
+            "meu sus digital",
+            "sus digital",
+            "carteira de vacinacao",
+            "historico de vacinas",
+            "resultado de exames"
+        ],
+        "resposta": "O Meu SUS Digital reúne informações de saúde registradas nos sistemas integrados ao SUS. Pela plataforma, é possível consultar, entre outros dados, histórico e carteira de vacinação, resultados de exames e atendimentos registrados. O acesso usa a conta gov.br.",
+        "fonte": "https://www.gov.br/saude/pt-br/composicao/seidigi/meususdigital/perguntas-e-respostas/cidadao",
+        "acessos": 0
+    },
+    {
+        "id": 5,
+        "categoria": "Assistência Social",
+        "titulo": "Inscrever ou atualizar dados no Cadastro Único",
+        "palavras_chave": [
+            "cadastro unico",
+            "cadunico",
+            "programas sociais",
+            "beneficios sociais",
+            "cras"
+        ],
+        "resposta": "A inscrição no Cadastro Único é realizada presencialmente no município, normalmente em posto de atendimento ou unidade indicada pela prefeitura. A página oficial informa os documentos e orienta que os dados sejam atualizados a cada dois anos ou sempre que houver mudança na família.",
+        "fonte": "https://www.gov.br/pt-br/servicos/inscrever-se-no-cadastro-unico-para-programas-sociais-do-governo-federal",
+        "acessos": 0
+    },
+    {
+        "id": 6,
+        "categoria": "Transporte",
+        "titulo": "Solicitar o Bilhete Único comum em São Paulo",
+        "palavras_chave": [
+            "bilhete unico",
+            "onibus",
+            "transporte publico",
+            "cartao de transporte",
+            "sptrans"
+        ],
+        "resposta": "A SPTrans orienta que o cadastro do Bilhete Único seja feito pelo site oficial. Depois de concluir o cadastro sem pendências, o cartão pode ser retirado em um Posto de Atendimento da SPTrans, conforme as orientações do serviço.",
+        "fonte": "https://www.sptrans.com.br/perguntas-e-respostas/?sobre=bilhete-unico",
+        "acessos": 0
+    }
+]
+
+
+
+
+  #sinonimos.json
+  {
+    "busao": [
+        "onibus",
+        "bilhete unico"
+    ],
+    "postinho": [
+        "ubs",
+        "posto de saude"
+    ],
+    "trampo": [
+        "emprego",
+        "carteira de trabalho"
+    ],
+    "documento": [
+        "titulo de eleitor",
+        "carteira de trabalho"
+    ],
+    "beneficio": [
+        "programas sociais",
+        "cadastro unico"
+    ],
+    "vacina": [
+        "carteira de vacinacao",
+        "historico de vacinas"
+    ],
+    "cartao": [
+        "bilhete unico",
+        "cartao de transporte"
+    ],
+    "eleitor": [
+        "titulo eleitoral",
+        "titulo de eleitor"
+    ]
+}
